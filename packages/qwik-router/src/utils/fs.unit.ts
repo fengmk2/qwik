@@ -1,6 +1,6 @@
 import { tmpdir } from 'node:os';
 import { basename, join } from 'node:path';
-import { assert, test } from 'vitest';
+import { assert, test } from '@voidzero-dev/vite-plus/test';
 import type { NormalizedPluginOptions } from '../buildtime/types';
 import {
   createFileId,

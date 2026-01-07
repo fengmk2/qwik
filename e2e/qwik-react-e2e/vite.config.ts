@@ -5,7 +5,7 @@
 import { qwikCity } from '@qwik.dev/router/vite';
 import { qwikVite } from '@qwik.dev/core/optimizer';
 import { qwikReact } from '@qwik.dev/react/vite';
-import { defineConfig, type UserConfig } from 'vite';
+import { defineConfig, type UserConfig } from '@voidzero-dev/vite-plus';
 import tsconfigPaths from 'vite-tsconfig-paths';
 import pkg from './package.json';
 

@@ -1,4 +1,4 @@
-import { assert, test } from 'vitest';
+import { assert, test } from '@voidzero-dev/vite-plus/test';
 import { extractParamNames } from './extract-params';
 
 test('should parse no params', () => {

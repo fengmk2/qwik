@@ -1,6 +1,6 @@
 import { qwikVite } from "@qwik.dev/core/optimizer";
 import { qwikRouter } from "@qwik.dev/router/vite";
-import { defineConfig } from "vite";
+import { defineConfig } from "@voidzero-dev/vite-plus";
 import pkg from "./package.json";
 import tsconfigPaths from "vite-tsconfig-paths";
 

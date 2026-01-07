@@ -1,6 +1,6 @@
 import { frontmatterAttrsToDocumentHead, parseFrontmatterAttrs } from './frontmatter';
 import type { FrontmatterAttrs } from '../types';
-import { assert, test } from 'vitest';
+import { assert, test } from '@voidzero-dev/vite-plus/test';
 
 test('frontmatter, one line', async () => {
   const yaml = 'title: Some Title';

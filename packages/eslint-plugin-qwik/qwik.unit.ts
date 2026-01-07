@@ -2,7 +2,7 @@ import { RuleTester, type RuleTesterConfig } from '@typescript-eslint/rule-teste
 import { readFile, readdir, stat } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import * as vitest from 'vitest';
+import * as vitest from '@voidzero-dev/vite-plus/test';
 import { rules } from './index';
 
 // https://typescript-eslint.io/packages/rule-tester/#vitest

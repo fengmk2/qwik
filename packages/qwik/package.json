@@ -22,7 +22,8 @@
     "image-size": "1.2.1",
     "kleur": "4.1.5",
     "prettier": "3.6.2",
-    "vitest": "4.0.1"
+    "vitest": "catalog:",
+    "@voidzero-dev/vite-plus": "catalog:"
   },
   "engines": {
     "node": "^18.17.0 || ^20.3.0 || >=21.0.0"

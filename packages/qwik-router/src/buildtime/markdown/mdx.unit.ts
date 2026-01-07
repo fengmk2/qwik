@@ -1,4 +1,4 @@
-import { describe, expect, test } from 'vitest';
+import { describe, expect, test } from '@voidzero-dev/vite-plus/test';
 import { createMdxTransformer } from './mdx';
 
 // It could be that new MDX versions change the output used for snapshot matching. Change as needed.

@@ -1,6 +1,6 @@
 import { join } from 'node:path';
 import { minify } from 'terser';
-import { build } from 'vite';
+import { build } from '@voidzero-dev/vite-plus';
 import { writePackageJson } from './package-json.ts';
 import {
   type BuildConfig,

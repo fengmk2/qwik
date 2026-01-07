@@ -1,4 +1,4 @@
-import { defineConfig } from 'vitest/config';
+import { defineConfig } from '@voidzero-dev/vite-plus';
 import tsconfigPaths from 'vite-tsconfig-paths';
 
 export default defineConfig({

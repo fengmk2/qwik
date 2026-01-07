@@ -1,8 +1,8 @@
 import { join } from 'node:path';
-import { build } from 'vite';
+import { build } from '@voidzero-dev/vite-plus';
 import { fileSize, type BuildConfig } from './util.ts';
 import { minify } from 'terser';
-import type { Plugin } from 'vite';
+import type { Plugin } from '@voidzero-dev/vite-plus';
 
 /**
  * Custom plugin to apply terser during the bundle generation. Vite doesn't minify library ES

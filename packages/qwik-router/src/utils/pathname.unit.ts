@@ -1,7 +1,7 @@
 import type { PathParams } from '../runtime/src/types';
 import { getPathnameForDynamicRoute, isSameOriginUrl, normalizePathname } from './pathname';
 import { parseRoutePathname } from '../buildtime/routing/parse-pathname';
-import { assert, test } from 'vitest';
+import { assert, test } from '@voidzero-dev/vite-plus/test';
 
 test('isSameOriginUrl', () => {
   const t = [

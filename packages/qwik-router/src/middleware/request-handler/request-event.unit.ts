@@ -1,4 +1,4 @@
-import { describe, expect, it, vi } from 'vitest';
+import { describe, expect, it, vi } from '@voidzero-dev/vite-plus/test';
 import { RedirectMessage } from './redirect-handler';
 import { createRequestEvent } from './request-event';
 import type { ServerRequestEvent } from './types';

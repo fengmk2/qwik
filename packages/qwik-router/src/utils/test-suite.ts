@@ -2,7 +2,7 @@
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { assert, beforeAll, test, type TestAPI } from 'vitest';
+import { assert, beforeAll, test, type TestAPI } from '@voidzero-dev/vite-plus/test';
 import { parseRoutesDir } from '../buildtime/build';
 import { createBuildContext } from '../buildtime/context';
 import type {

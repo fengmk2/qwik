@@ -1,5 +1,5 @@
 import { DBSCAN } from 'density-clustering';
-import { assert, test } from 'vitest';
+import { assert, test } from '@voidzero-dev/vite-plus/test';
 
 test('dbscan', () => {
   const dataset = [

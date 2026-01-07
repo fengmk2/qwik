@@ -1,4 +1,4 @@
-import { assert } from 'vitest';
+import { assert } from '@voidzero-dev/vite-plus/test';
 import { testAppSuite } from '../utils/test-suite';
 
 const test = testAppSuite('Build Pages');

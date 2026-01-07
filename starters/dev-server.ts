@@ -18,7 +18,11 @@ import {
 } from "node:fs";
 import { join, relative, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { build, type InlineConfig, type PluginOption } from "vite";
+import {
+  build,
+  type InlineConfig,
+  type PluginOption,
+} from "@voidzero-dev/vite-plus";
 import type { PackageJSON } from "../scripts/types.ts";
 
 const isWindows = process.platform === "win32";

@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import url from 'node:url';
 import matter from 'gray-matter';
-import { loadEnv } from 'vite';
+import { loadEnv } from '@voidzero-dev/vite-plus';
 
 const rootDir = path.join(path.dirname(url.fileURLToPath(import.meta.url)), '..', '..');
 export const PRIVATE_GITHUB_ACCESS_TOKEN =

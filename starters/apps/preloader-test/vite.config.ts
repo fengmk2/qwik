@@ -2,7 +2,11 @@
  * This is the base config for vite.
  * When building, the adapter config is used which loads this file and extends it.
  */
-import { defineConfig, type UserConfig, type Plugin } from "vite";
+import {
+  defineConfig,
+  type UserConfig,
+  type Plugin,
+} from "@voidzero-dev/vite-plus";
 import { qwikVite } from "@qwik.dev/core/optimizer";
 import { qwikRouter } from "@qwik.dev/router/vite";
 import crypto from "crypto";

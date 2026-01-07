@@ -1,5 +1,5 @@
 import { join } from 'node:path';
-import { build } from 'vite';
+import { build } from '@voidzero-dev/vite-plus';
 import { type BuildConfig } from './util.ts';
 
 export async function submoduleInsights(config: BuildConfig) {

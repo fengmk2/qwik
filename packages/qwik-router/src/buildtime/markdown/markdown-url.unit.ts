@@ -2,7 +2,7 @@ import { getMarkdownRelativeUrl } from './markdown-url';
 import type { NormalizedPluginOptions } from '../types';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { assert, test } from 'vitest';
+import { assert, test } from '@voidzero-dev/vite-plus/test';
 
 const routesDir = tmpdir();
 const serverPluginsDir = tmpdir();
