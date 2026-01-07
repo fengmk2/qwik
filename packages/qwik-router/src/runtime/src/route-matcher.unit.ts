@@ -1,4 +1,4 @@
-import { assert, describe, test } from 'vitest';
+import { assert, describe, test } from '@voidzero-dev/vite-plus/test';
 import { matchRoute } from './route-matcher';
 
 describe('route-matcher', () => {

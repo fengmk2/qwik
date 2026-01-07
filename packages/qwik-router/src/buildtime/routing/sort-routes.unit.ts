@@ -2,7 +2,7 @@ import type { BuiltRoute } from '../types';
 import { createFileId } from '../../utils/fs';
 import { parseRoutePathname } from './parse-pathname';
 import { routeSortCompare } from './sort-routes';
-import { test, assert } from 'vitest';
+import { test, assert } from '@voidzero-dev/vite-plus/test';
 
 test('routeSortCompare', () => {
   const pathnames = [

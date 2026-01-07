@@ -1,5 +1,5 @@
 import { minify } from 'terser';
-import type { Plugin } from 'vite';
+import type { Plugin } from '@voidzero-dev/vite-plus';
 
 const isCompiledStringId = (id: string) => /[?&]compiled-string/.test(id);
 

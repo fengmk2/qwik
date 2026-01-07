@@ -1,4 +1,4 @@
-import { assert, test } from 'vitest';
+import { assert, test } from '@voidzero-dev/vite-plus/test';
 import { clientNavigate, newScrollState } from './client-navigate';
 
 test('initialize and push empty scroll history state on navigate', () => {

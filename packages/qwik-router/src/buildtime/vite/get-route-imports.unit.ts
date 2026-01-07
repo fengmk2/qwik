@@ -1,5 +1,5 @@
 import { type QwikBundle, type QwikManifest } from '@qwik.dev/core/optimizer';
-import { describe, expect, test } from 'vitest';
+import { describe, expect, test } from '@voidzero-dev/vite-plus/test';
 import type { BuiltLayout, BuiltRoute } from '../types';
 import { getRouteImports } from './get-route-imports';
 

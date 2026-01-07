@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect } from '@voidzero-dev/vite-plus/test';
 import { _TextEncoderStream_polyfill } from './polyfill';
 
 describe('_TextEncoderStream_polyfill tests', () => {

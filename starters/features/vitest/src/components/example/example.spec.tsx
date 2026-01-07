@@ -1,5 +1,5 @@
 import { createDOM } from "@qwik.dev/core/testing";
-import { expect, test } from "vitest";
+import { expect, test } from "@voidzero-dev/vite-plus/test";
 import { ExampleTest } from "./example";
 
 test(`[ExampleTest Component]: Should render ⭐`, async () => {

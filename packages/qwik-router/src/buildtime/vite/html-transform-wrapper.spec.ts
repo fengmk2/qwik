@@ -1,4 +1,4 @@
-import { describe, it, expect, vi, beforeEach } from 'vitest';
+import { describe, it, expect, vi, beforeEach } from '@voidzero-dev/vite-plus/test';
 import { wrapResponseForHtmlTransform } from './html-transform-wrapper';
 import type { IncomingMessage } from 'node:http';
 import type { ViteDevServer } from 'vite';

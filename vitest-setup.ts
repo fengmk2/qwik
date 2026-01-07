@@ -1,4 +1,4 @@
-import { beforeAll } from 'vitest';
+import { beforeAll } from '@voidzero-dev/vite-plus/test';
 
 // This has to run before qdev.ts loads. `beforeAll` is too late
 globalThis.qTest = true;

@@ -54,9 +54,10 @@
     "tsm": "2.3.0",
     "typescript": "5.9.3",
     "valibot": "0.33.3",
-    "vite": "7.2.2",
+    "vite": "catalog:",
     "vite-tsconfig-paths": "5.1.4",
-    "wrangler": "3.65.1"
+    "wrangler": "3.65.1",
+    "@voidzero-dev/vite-plus": "catalog:"
   },
   "engines": {
     "node": "^18.17.0 || ^20.3.0 || >=21.0.0",
@@ -71,13 +72,13 @@
     "build": "pnpm build.repl-sw && qwik build",
     "build.client": "vite build",
     "build.preview": "NODE_OPTIONS=--max-old-space-size=8192 vite build --ssr src/entry.preview.tsx",
-    "build.repl-sw": "vite --config vite.config-repl-sw build",
+    "build.repl-sw": "vite dev --config vite.config-repl-sw build",
     "build.server": "NODE_OPTIONS=--max-old-space-size=8192 vite build -c adapters/cloudflare-pages/vite.config",
     "build.showcase": "pnpm node scripts/showcase.ts",
     "codesandbox.sync": "node codesandbox.sync.ts",
     "contributors": "node contributors.ts",
     "deploy": "wrangler pages publish ./dist",
-    "dev": "node check-qwik-build.ts && vite --mode ssr --open",
+    "dev": "node check-qwik-build.ts && vite dev --mode ssr --open",
     "dev.debug": "node --inspect-brk ../../node_modules/vite/bin/vite.js --mode ssr --force",
     "prebuild.core": "node check-qwik-build.ts",
     "preview": "qwik build preview && vite preview --open",

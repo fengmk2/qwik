@@ -1,5 +1,5 @@
 import { qwikVite } from '@qwik.dev/core/optimizer';
-import { defineConfig } from 'vite';
+import { defineConfig } from '@voidzero-dev/vite-plus';
 import pkg from './package.json';
 
 export default defineConfig((config) => {

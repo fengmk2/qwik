@@ -1,4 +1,4 @@
-import { assert, describe, test } from 'vitest';
+import { assert, describe, test } from '@voidzero-dev/vite-plus/test';
 import { parseRoutePathname } from '../../buildtime/routing/parse-pathname';
 import { getMenuLoader } from './routing';
 import type { MenuData } from './types';

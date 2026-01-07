@@ -1,5 +1,5 @@
 import { dirname, join } from 'node:path';
-import type { Plugin } from 'vite';
+import type { Plugin } from '@voidzero-dev/vite-plus';
 
 const SOURCE_PREFIX = 'source:';
 const RESOLVED_SOURCE_PREFIX = '\0source:';

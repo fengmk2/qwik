@@ -1,4 +1,4 @@
-import { assert, test } from 'vitest';
+import { assert, test } from '@voidzero-dev/vite-plus/test';
 import type { NormalizedPluginOptions, RouteSourceFile } from '../types';
 import { resolveLayout } from './resolve-source-file';
 import { getSourceFile } from './source-file';

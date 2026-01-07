@@ -1,5 +1,5 @@
 import { domRender, ssrRenderToDom, trigger } from "@qwik.dev/core/testing";
-import { beforeEach, describe, expect, it } from "vitest";
+import { beforeEach, describe, expect, it } from "@voidzero-dev/vite-plus/test";
 import { RefRoot } from "./ref";
 
 const debug = false; //true;

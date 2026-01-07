@@ -1,7 +1,14 @@
 /* eslint-disable no-console */
 import { existsSync, readFileSync, writeFileSync } from 'fs';
 import { join } from 'path';
-import { assert, beforeAll, beforeEach, describe, expect, test } from 'vitest';
+import {
+  assert,
+  beforeAll,
+  beforeEach,
+  describe,
+  expect,
+  test,
+} from '@voidzero-dev/vite-plus/test';
 import {
   assertHostUnused,
   DEFAULT_TIMEOUT,

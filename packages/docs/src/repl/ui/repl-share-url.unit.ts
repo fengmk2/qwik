@@ -1,5 +1,5 @@
 import { strFromU8 } from 'fflate';
-import { assert, expect, test } from 'vitest';
+import { assert, expect, test } from '@voidzero-dev/vite-plus/test';
 import {
   compressFiles,
   createPlaygroundShareUrl,

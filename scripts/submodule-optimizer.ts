@@ -1,7 +1,7 @@
 import { platformArchTriples } from '@napi-rs/triples';
 import { constants, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { build as viteBuild, type UserConfig } from 'vite';
+import { build as viteBuild, type UserConfig } from '@voidzero-dev/vite-plus';
 import { compiledStringPlugin } from './compiled-string-plugin.ts';
 import { inlineQwikScriptsEsBuild } from './submodule-qwikloader.ts';
 import { access, getBanner, target, writeFile, type BuildConfig } from './util.ts';

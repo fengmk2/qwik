@@ -5,7 +5,7 @@ import {
   type JSXOutput,
 } from "@qwik.dev/core";
 import { domRender, ssrRenderToDom, trigger } from "@qwik.dev/core/testing";
-import { beforeEach, describe, expect, it } from "vitest";
+import { beforeEach, describe, expect, it } from "@voidzero-dev/vite-plus/test";
 import { Issue5506, SlotParent } from "./slot";
 
 //////////////////////////////
@@ -15,7 +15,7 @@ interface CustomMatchers<R = unknown> {
   toMatchDOM(expectedDOM: JSXOutput): Promise<R>;
 }
 
-declare module "vitest" {
+declare module "@voidzero-dev/vite-plus/test" {
   interface Assertion<T = any> extends CustomMatchers<T> {}
   interface AsymmetricMatchersContaining extends CustomMatchers {}
 }

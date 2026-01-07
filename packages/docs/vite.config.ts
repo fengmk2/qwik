@@ -10,7 +10,13 @@ import { transformerMetaHighlight, transformerMetaWordHighlight } from '@shikijs
 import type { ShikiTransformer } from '@shikijs/types';
 import tailwindcss from '@tailwindcss/vite';
 import path, { resolve } from 'node:path';
-import { defineConfig, loadEnv, type Plugin, type Rollup, type UserConfig } from 'vite';
+import {
+  defineConfig,
+  loadEnv,
+  type Plugin,
+  type Rollup,
+  type UserConfig,
+} from '@voidzero-dev/vite-plus';
 import { compiledStringPlugin } from '../../scripts/compiled-string-plugin.js';
 import { examplesData, playgroundData, rawSource, tutorialData } from './vite.repl-apps';
 import { sourceResolver } from './vite.source-resolver';
